@@ -70,3 +70,6 @@ a,b = 1,10
 # print(not(data.isdigit()))
 
 
+fdwfw
+wwfwff
+fdw

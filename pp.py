@@ -58,7 +58,7 @@
 # data = "Male"  if gender == "M" else "Female"
 # print (data)
 
-a,b = 1,10
+# a,b = 1,10
 # print(a)
 # print(b)
 
@@ -68,5 +68,3 @@ a,b = 1,10
 
 # data = "1234"
 # print(not(data.isdigit()))
-
-
